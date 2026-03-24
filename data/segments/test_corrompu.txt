@@ -1,0 +1,2 @@
+Segment: transmission_id=300, station_code=YYZ, segment_num=0, is_final=0, year=2026, month=1, day=5, hour=9, temperature=2.0, priority=3, checksum=0xB61, raw_data=09 2.0
+Segment: transmission_id=300, station_code=YYZ, segment_num=0, is_final=0, year=2026, month=1, day=5, hour=9, temperature=3.0, priority=3, checksum=0xB6C, raw_data=09 3.0

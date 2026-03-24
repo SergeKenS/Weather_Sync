@@ -1,0 +1,2 @@
+Segment: transmission_id=400, station_code=YOW, segment_num=0, is_final=0, year=2026, month=4, day=1, hour=0, temperature=3.5, priority=2, checksum=0xBB9, raw_data=00 3.5
+Segment: transmission_id=400, station_code=YOW, segment_num=1, is_final=0, year=2026, month=4, day=1, hour=6, temperature=5.0, priority=2, checksum=0xBD2, raw_data=06 5.0

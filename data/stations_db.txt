@@ -1,0 +1,97 @@
+CODE,NAME,PROVINCE
+YYC,Calgary Intl,AB
+CYYC,Calgary Intl,AB
+YEG,Edmonton Intl,AB
+CYEG,Edmonton Intl,AB
+YMM,Fort McMurray,AB
+CYMM,Fort McMurray,AB
+YQL,Lethbridge,AB
+CYQL,Lethbridge,AB
+YXC,Cranbrook,AB
+CYXC,Cranbrook,AB
+YVR,Vancouver Intl,BC
+CYVR,Vancouver Intl,BC
+YYJ,Victoria Intl,BC
+CYYJ,Victoria Intl,BC
+YXX,Abbotsford,BC
+CYXX,Abbotsford,BC
+YKA,Kamloops,BC
+CYKA,Kamloops,BC
+YLW,Kelowna,BC
+CYLW,Kelowna,BC
+YXS,Prince George,BC
+CYXS,Prince George,BC
+YWG,Winnipeg/Richardson Intl,MB
+CYWG,Winnipeg/Richardson Intl,MB
+YBR,Brandon,MB
+CYBR,Brandon,MB
+YFC,Fredericton,NB
+CYFC,Fredericton,NB
+YQM,Moncton,NB
+CYQM,Moncton,NB
+YSJ,Saint John,NB
+CYSJ,Saint John,NB
+YYT,St. John's Intl,NL
+CYYT,St. John's Intl,NL
+YDF,Deer Lake,NL
+CYDF,Deer Lake,NL
+YYR,Goose Bay,NL
+CYYR,Goose Bay,NL
+YGR,Iles de la Madeleine,NL
+CYGR,Iles de la Madeleine,NL
+YZF,Yellowknife,NT
+CYZF,Yellowknife,NT
+YHZ,Halifax/Stanfield Intl,NS
+CYHZ,Halifax/Stanfield Intl,NS
+YQI,Yarmouth,NS
+CYQI,Yarmouth,NS
+YSY,Sydney,NS
+CYSY,Sydney,NS
+YFB,Iqaluit,NU
+CYFB,Iqaluit,NU
+YYZ,Toronto/Lester B. Pearson Intl,ON
+CYYZ,Toronto/Lester B. Pearson Intl,ON
+YOW,Ottawa/Macdonald-Cartier Intl,ON
+CYOW,Ottawa/Macdonald-Cartier Intl,ON
+YHM,Hamilton,ON
+CYHM,Hamilton,ON
+YXU,London,ON
+CYXU,London,ON
+YQG,Windsor,ON
+CYQG,Windsor,ON
+YSB,Sudbury,ON
+CYSB,Sudbury,ON
+YTS,Timmins,ON
+CYTS,Timmins,ON
+YTZ,Toronto/Billy Bishop,ON
+CYTZ,Toronto/Billy Bishop,ON
+YKF,Kitchener-Waterloo,ON
+CYKF,Kitchener-Waterloo,ON
+YQT,Thunder Bay,ON
+CYQT,Thunder Bay,ON
+YYG,Charlottetown,PE
+CYYG,Charlottetown,PE
+YUL,Montreal/Pierre Elliott Trudeau Intl,QC
+CYUL,Montreal/Pierre Elliott Trudeau Intl,QC
+YQB,Quebec/Jean Lesage Intl,QC
+CYQB,Quebec/Jean Lesage Intl,QC
+YMX,Montreal/Mirabel,QC
+CYMX,Montreal/Mirabel,QC
+YHU,Montreal/Saint-Hubert,QC
+CYHU,Montreal/Saint-Hubert,QC
+YVO,Val-d'Or,QC
+CYVO,Val-d'Or,QC
+YBG,Bagotville,QC
+CYBG,Bagotville,QC
+YQY,Sydney,QC
+CYQY,Sydney,QC
+YGK,Kingston,QC
+CYGK,Kingston,QC
+YXE,Saskatoon/John G. Diefenbaker Intl,SK
+CYXE,Saskatoon/John G. Diefenbaker Intl,SK
+YQR,Regina Intl,SK
+CYQR,Regina Intl,SK
+YXY,Whitehorse,YT
+CYXY,Whitehorse,YT
+YDA,Dawson City,YT
+CYDA,Dawson City,YT

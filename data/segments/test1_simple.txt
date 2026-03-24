@@ -1,0 +1,6 @@
+Segment: transmission_id=100, station_code=YUL, segment_num=0, is_final=0, year=2026, month=2, day=15, hour=0, temperature=-18.3, priority=3, checksum=0xA1C, raw_data=00 -18.3
+Segment: transmission_id=100, station_code=YUL, segment_num=1, is_final=0, year=2026, month=2, day=15, hour=3, temperature=-19.5, priority=3, checksum=0xA1A, raw_data=03 -19.5
+Segment: transmission_id=100, station_code=YUL, segment_num=2, is_final=0, year=2026, month=2, day=15, hour=6, temperature=-20.1, priority=3, checksum=0xA0F, raw_data=06 -20.1
+Segment: transmission_id=100, station_code=YUL, segment_num=3, is_final=0, year=2026, month=2, day=15, hour=9, temperature=-18.7, priority=3, checksum=0xA31, raw_data=09 -18.7
+Segment: transmission_id=100, station_code=YUL, segment_num=4, is_final=0, year=2026, month=2, day=15, hour=12, temperature=-16.2, priority=3, checksum=0xA41, raw_data=12 -16.2
+Segment: transmission_id=100, station_code=YUL, segment_num=5, is_final=1, year=2026, month=2, day=15, hour=15, temperature=-15.8, priority=3, checksum=0xA52, raw_data=15 -15.8

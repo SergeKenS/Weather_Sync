@@ -1,0 +1,8 @@
+*.o
+weather_sync
+weatherstats/weatherstats
+data/synced/
+reports/
+sync_report.json
+stats.txt
+*.html

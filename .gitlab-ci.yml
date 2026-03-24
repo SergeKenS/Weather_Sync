@@ -1,0 +1,36 @@
+image: ubuntu:22.04
+
+before_script:
+  - apt-get update -qq
+  - apt-get install -y -qq gcc make libcunit1-dev
+
+stages:
+  - build
+  - test
+
+compilation:
+  stage: build
+  script:
+    - make clean
+    - make
+  artifacts:
+    paths:
+      - weather_sync
+      - weatherstats/weatherstats
+      - src/*.o
+      - weatherstats/*.o
+
+tests_unitaires:
+  stage: test
+  script:
+    - make test-unit
+
+tests_fonctionnels:
+  stage: test
+  script:
+    - make test-func
+
+tests_integration:
+  stage: test
+  script:
+    - make test-integration
